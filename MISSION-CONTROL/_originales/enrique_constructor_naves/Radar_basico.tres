@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Componente" format=3 uid="uid://c3iq8e52inn58"]
+
+[ext_resource type="Script" uid="uid://ckliq2hgxgggr" path="res://Piezas.gd" id="1_5r00p"]
+
+[resource]
+script = ExtResource("1_5r00p")
+nombre = "Radar basico"
+tipo = 2
+masa = 5.0
+costo = 80

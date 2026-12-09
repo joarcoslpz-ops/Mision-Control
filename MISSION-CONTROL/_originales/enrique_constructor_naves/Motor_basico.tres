@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Componente" format=3 uid="uid://b84fac6fv847b"]
+
+[ext_resource type="Script" uid="uid://ckliq2hgxgggr" path="res://Piezas.gd" id="1_tlwxl"]
+
+[resource]
+script = ExtResource("1_tlwxl")
+nombre = "Motor Basico"
+masa = 20.0
+costo = 150
+capacidad = 100.0

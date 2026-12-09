@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://dswt17xdbwh76"]
+
+[ext_resource type="Texture2D" uid="uid://ckey3ji4rx14i" path="res://Naves/Nave espacial.png" id="1_2d16u"]
+[ext_resource type="Script" uid="uid://b3l7s8wnevmvh" path="res://hangar.gd" id="1_fqqng"]
+[ext_resource type="Script" uid="uid://ckliq2hgxgggr" path="res://Piezas.gd" id="2_p8fl2"]
+[ext_resource type="Resource" uid="uid://b84fac6fv847b" path="res://Motor_basico.tres" id="3_1itio"]
+[ext_resource type="Texture2D" uid="uid://bmwoeivv8wguo" path="res://Naves/Cohete.png" id="3_34qk5"]
+[ext_resource type="Resource" uid="uid://c380epru2txjd" path="res://Motor_potente.tres" id="4_ei0ig"]
+[ext_resource type="Resource" uid="uid://dqkudcdu1y1gd" path="res://Tanque_chico.tres" id="5_pl0hy"]
+[ext_resource type="Resource" uid="uid://seygvbes6kiu" path="res://Tanque_grande.tres" id="6_4iy7e"]
+[ext_resource type="Resource" uid="uid://c3iq8e52inn58" path="res://Radar_basico.tres" id="7_phkld"]
+[ext_resource type="Resource" uid="uid://c4cix5ubdk4ap" path="res://Sensor_avanzado.tres" id="8_0jcs1"]
+
+[node name="Hangar" type="Control" unique_id=628123538]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fqqng")
+img_transbordador = ExtResource("1_2d16u")
+img_cohete = ExtResource("3_34qk5")
+lista_motores_datos = Array[ExtResource("2_p8fl2")]([ExtResource("3_1itio"), ExtResource("4_ei0ig")])
+lista_combustibles_datos = Array[ExtResource("2_p8fl2")]([ExtResource("5_pl0hy"), ExtResource("6_4iy7e")])
+lista_instrumentos_datos = Array[ExtResource("2_p8fl2")]([ExtResource("7_phkld"), ExtResource("8_0jcs1")])
+
+[node name="PanelMenu" type="VBoxContainer" parent="." unique_id=588139662]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.682
+anchor_top = 0.52400005
+anchor_right = 1.682
+anchor_bottom = 0.52400005
+offset_left = -1337.6641
+offset_top = -219.55203
+offset_right = -987.66406
+offset_bottom = -8.552032
+
+[node name="LabelNave" type="Label" parent="PanelMenu" unique_id=564028048]
+layout_mode = 2
+
+[node name="ListaMotores" type="OptionButton" parent="PanelMenu" unique_id=170917058]
+layout_mode = 2
+
+[node name="ListaCombustible" type="OptionButton" parent="PanelMenu" unique_id=1260291162]
+layout_mode = 2
+
+[node name="ListaInstrumentos" type="OptionButton" parent="PanelMenu" unique_id=1434817633]
+layout_mode = 2
+
+[node name="LabelMasa" type="Label" parent="PanelMenu" unique_id=1193692372]
+layout_mode = 2
+
+[node name="LabelCosto" type="Label" parent="PanelMenu" unique_id=501582845]
+layout_mode = 2
+
+[node name="LabelCapacidades" type="Label" parent="PanelMenu" unique_id=2009641722]
+layout_mode = 2
+
+[node name="BotonConfirmar" type="Button" parent="PanelMenu" unique_id=2001923755]
+layout_mode = 2
+text = "Confirmar Nave"
+
+[node name="VistaNave" type="Sprite2D" parent="." unique_id=472223081]
+position = Vector2(250, 300)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_2d16u")
+
+[node name="BotonCambiarNave" type="Button" parent="." unique_id=1714659291]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 480.0
+offset_right = 318.0
+offset_bottom = 511.0
+text = "Cambiar Nave
+"

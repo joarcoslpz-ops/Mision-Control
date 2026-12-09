@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Componente" format=3 uid="uid://c380epru2txjd"]
+
+[ext_resource type="Script" uid="uid://ckliq2hgxgggr" path="res://Piezas.gd" id="1_r4wl5"]
+
+[resource]
+script = ExtResource("1_r4wl5")
+nombre = "Motor Potente"
+masa = 45.0
+costo = 350
+capacidad = 200.0

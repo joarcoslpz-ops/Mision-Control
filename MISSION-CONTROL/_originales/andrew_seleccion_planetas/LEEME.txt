@@ -1,0 +1,14 @@
+DISENO DE SELECCION DE PLANETAS Y MISIONES
+==========================================
+Como usarlo:
+1. Cierra Godot.
+2. Descomprime este zip DENTRO de la carpeta de tu proyecto (donde esta project.godot).
+   Si Windows pregunta, elige "Reemplazar los archivos".
+3. Abre el proyecto en Godot y abre scenes/missions/planet_select.tscn. Pulsa F6.
+
+NO incluye project.godot (los autoloads MissionManager y GameState ya los tienes).
+
+Para el equipo de diseno:
+- El tema de botones esta en assets/ui/tema_mision.tres (afecta a todos los botones de esa pantalla).
+- NO renombrar ni mover de padre los nodos: VBoxContainer, Info y BuildButton.
+- Cambiar el fondo: nodo Fondo -> propiedad Texture (hay fondo_espacio, fondo_estacion y fondo_cabina).

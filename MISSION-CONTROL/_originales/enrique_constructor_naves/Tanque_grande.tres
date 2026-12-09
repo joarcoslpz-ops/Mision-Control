@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Componente" format=3 uid="uid://seygvbes6kiu"]
+
+[ext_resource type="Script" uid="uid://ckliq2hgxgggr" path="res://Piezas.gd" id="1_0douc"]
+
+[resource]
+script = ExtResource("1_0douc")
+nombre = "Tanque Grande"
+tipo = 1
+masa = 40.0
+costo = 250
+capacidad = 500.0

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Componente" format=3 uid="uid://dqkudcdu1y1gd"]
+
+[ext_resource type="Script" uid="uid://ckliq2hgxgggr" path="res://Piezas.gd" id="1_m1rrx"]
+
+[resource]
+script = ExtResource("1_m1rrx")
+nombre = "Tanque Chico"
+tipo = 1
+masa = 15.0
+capacidad = 200.0

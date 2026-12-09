@@ -1,0 +1,70 @@
+[gd_resource type="Theme" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ui/boton_normal.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/ui/boton_hover.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/ui/boton_pressed.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/ui/boton_disabled.png" id="4"]
+
+[sub_resource type="StyleBoxTexture" id="sb_normal"]
+texture = ExtResource("1")
+texture_margin_left = 14.0
+texture_margin_top = 12.0
+texture_margin_right = 14.0
+texture_margin_bottom = 12.0
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="sb_hover"]
+texture = ExtResource("2")
+texture_margin_left = 14.0
+texture_margin_top = 12.0
+texture_margin_right = 14.0
+texture_margin_bottom = 12.0
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="sb_pressed"]
+texture = ExtResource("3")
+texture_margin_left = 14.0
+texture_margin_top = 12.0
+texture_margin_right = 14.0
+texture_margin_bottom = 12.0
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="sb_disabled"]
+texture = ExtResource("4")
+texture_margin_left = 14.0
+texture_margin_top = 12.0
+texture_margin_right = 14.0
+texture_margin_bottom = 12.0
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxEmpty" id="sb_empty"]
+
+[resource]
+default_font_size = 18
+Button/colors/font_color = Color(0.92, 0.93, 1, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/colors/font_pressed_color = Color(0.02, 0.05, 0.2, 1)
+Button/colors/font_hover_pressed_color = Color(0.02, 0.05, 0.2, 1)
+Button/colors/font_focus_color = Color(0.92, 0.93, 1, 1)
+Button/colors/font_disabled_color = Color(0.42, 0.4, 0.62, 1)
+Button/font_sizes/font_size = 18
+Button/styles/normal = SubResource("sb_normal")
+Button/styles/hover = SubResource("sb_hover")
+Button/styles/pressed = SubResource("sb_pressed")
+Button/styles/hover_pressed = SubResource("sb_pressed")
+Button/styles/disabled = SubResource("sb_disabled")
+Button/styles/focus = SubResource("sb_empty")
+Label/colors/font_color = Color(0.9, 0.92, 1, 1)
+Label/font_sizes/font_size = 20

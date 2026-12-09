@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Componente" format=3 uid="uid://c4cix5ubdk4ap"]
+
+[ext_resource type="Script" uid="uid://ckliq2hgxgggr" path="res://Piezas.gd" id="1_q2hx0"]
+
+[resource]
+script = ExtResource("1_q2hx0")
+nombre = "Sensor Avanzado"
+tipo = 2
+masa = 12.0
+costo = 200
+capacidad = 150.0
